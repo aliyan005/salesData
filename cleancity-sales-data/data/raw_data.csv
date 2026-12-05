@@ -1,0 +1,52 @@
+
+order_id,order_date,customer_name,city,product,category,quantity,unit_price,payment_method
+CC001,2026-01-05,Ali Khan,Islamabad,Recycling Bag,Accessories,3,500,Cash
+CC002,05/01/2026,Sara Ahmed,Lahore,Dustbin,Equipment,2,1200,Card
+CC003,2026-01-07,Ahmed Raza,Karachi,Gloves,Safety,5,300,Cash
+CC004,,Usman Ali,Islamabad,Trash Bin,Equipment,1,2500,Online
+CC005,2026/01/09,Fatima Noor,Rawalpindi,Recycling Bag,Accessories,4,500,Card
+CC006,2026-01-10,,Lahore,Gloves,Safety,2,300,Cash
+CC007,2026-01-11,Hassan Khan,Karachi,Dustbin,Equipment,0,1200,Online
+CC008,12-01-2026,Ayesha Malik,Islamabad,Trash Bag,Accessories,10,150,Cash
+CC009,2026-01-13,Bilal Ahmed, Lahore ,Gloves,Safety,3,300,Card
+CC010,2026-01-14,Zain Ali,Karachi,Dustbin,Equipment,-2,1200,Online
+CC011,2026-01-15,Noor Fatima,Islamabad,Recycling Bag,Accessories,5,500,Cash
+CC012,16/01/2026,Omar Shah,Rawalpindi,Trash Bin,Equipment,2,2500,Card
+CC013,2026-01-17,Areeba Khan,,Gloves,Safety,4,300,Cash
+CC014,2026-01-18,Saad Malik,Lahore,Dustbin,Equipment,3,1200,Online
+CC015,2026-01-19,Ali Khan,Islamabad,Recycling Bag,Accessories,3,500,Cash
+CC016,2026-01-20,Hamza Raza,Karachi,Gloves,Safety,6,300,Card
+CC017,2026-01-21,Maham Noor,Rawalpindi,Trash Bag,Accessories,8,150,Cash
+CC018,2026-01-22,Usman Ali,Islamabad,Dustbin,Equipment,2,1200,Online
+CC019,23/01/2026,Sana Ahmed,Lahore,Recycling Bag,Accessories,3,500,Card
+CC020,2026-01-24,Ahmed Raza,Karachi,Gloves,Safety,5,300,Cash
+CC021,2026-01-25,  Fatima Noor  ,Rawalpindi,Trash Bin,Equipment,1,2500,Online
+CC022,2026-01-26,Zain Ali,Islamabad,Dustbin,Equipment,2,1200,Mobile Wallet
+CC023,2026-01-27,Ayesha Malik,Lahore,Gloves,Safety,4,300,Cash
+CC024,2026-01-28,Bilal Ahmed,Karachi,Recycling Bag,Accessories,3,500,Card
+CC025,2026-01-29,Omar Shah,Rawalpindi,Trash Bag,Accessories,7,150,Cash
+CC026,2026-01-30,Saad Malik,Islamabad,Dustbin,Equipment,2,1200,Online
+CC027,2026-01-31,Hassan Khan,Lahore,Gloves,Safety,5,300,Cash
+CC028,2026-02-01,Noor Fatima,Karachi,Trash Bin,Equipment,1,2500,Card
+CC029,2026-02-02,Areeba Khan,Islamabad,Recycling Bag,Accessories,4,500,Cash
+CC030,2026-02-03,Saad Malik,Lahore,Dustbin,Equipment,2,1200,Online
+CC031,2026-02-04,Hamza Raza,Rawalpindi,Gloves,Safety,3,300,Card
+CC032,2026-02-05,Sana Ahmed,Karachi,Trash Bag,Accessories,10,150,Cash
+CC033,2026-02-06,Ali Khan,Islamabad,Trash Bin,Equipment,1,2500,Online
+CC034,2026-02-07,Usman Ali,Lahore,Gloves,Safety,4,300,Cash
+CC035,2026-02-08,Maham Noor,Rawalpindi,Recycling Bag,Accessories,2,500,Card
+CC036,2026-02-09,Bilal Ahmed,Karachi,Dustbin,Equipment,3,1200,Online
+CC037,2026-02-10,Fatima Noor,Islamabad,Gloves,Safety,5,300,Cash
+CC038,2026-02-11,Omar Shah,Lahore,Trash Bag,Accessories,6,150,Cash
+CC039,2026-02-12,Ayesha Malik,Karachi,Trash Bin,Equipment,2,2500,Card
+CC040,2026-02-13,Hassan Khan,Rawalpindi,Dustbin,Equipment,2,1200,Online
+CC041,2026-02-14,Zain Ali,Islamabad,Gloves,Safety,3,300,Cash
+CC042,2026-02-15,Noor Fatima,Lahore,Recycling Bag,Accessories,4,500,Card
+CC043,2026-02-16,Saad Malik,Karachi,Trash Bin,Equipment,1,2500,Online
+CC044,2026-02-17,Areeba Khan,Rawalpindi,Gloves,Safety,5,300,Cash
+CC045,2026-02-18,Hamza Raza,Islamabad,Dustbin,Equipment,2,1200,Mobile Wallet
+CC046,2026-02-19,Sana Ahmed,Lahore,Trash Bag,Accessories,8,150,Cash
+CC047,2026-02-20,Ali Khan,Karachi,Recycling Bag,Accessories,3,500,Card
+CC048,2026-02-21,Usman Ali,Rawalpindi,Dustbin,Equipment,2,1200,Online
+CC049,2026-02-22,Fatima Noor,Islamabad,Gloves,Safety,4,300,Cash
+CC050,2026-02-23,Ahmed Raza,Lahore,Trash Bin,Equipment,1,2500,Card
